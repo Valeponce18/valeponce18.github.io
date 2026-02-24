@@ -1,2 +1,172 @@
-<h1>Catalina Catarina – Detalles que Sonríen</h1>
-<p>Combinamos cuidado, calidad y sabor en lunch boxes escolares, creando momentos de sabor y diversión que encantan a los niños.</p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catalina Catarina – Detalles que Sonríen: Combinamos cuidado, calidad y sabor en lunch boxes escolares, creando momentos de sabor y diversión que encantan a los niños.">
+  <title>Catalina Catarina – Detalles que Sonríen</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFF0F5; /* rosa pastel suave */
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #F8C8DC; /* rosa medio */
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-family: 'Lora', serif;
+      font-size: 3em;
+      color: #D94F70; /* rojo oscuro suave */
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.3em;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* BOTON CTA */
+    .cta-button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 35px;
+      font-size: 1em;
+      background-color: #F28C9D; /* rojo pastel vibrante */
+      color: white;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+
+    .cta-button:hover {
+      background-color: #D94F70; /* rojo más fuerte al pasar el mouse */
+    }
+
+    /* SECCIÓN DE PRODUCTOS */
+    .products {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin: 50px 20px;
+    }
+
+    .product-card {
+      background-color: #FFE4EC; /* rosa muy suave */
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(242,140,157,0.2); /* sombra rosa tenue */
+      padding: 20px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .product-card h3 {
+      margin: 15px 0 10px;
+      color: #D94F70; /* rojo oscuro suave */
+    }
+
+    .product-card p {
+      font-size: 0.95em;
+      color: #555;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #F8C8DC; /* rosa medio */
+      padding: 25px 20px;
+      text-align: center;
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    footer a {
+      color: #D94F70; /* rojo oscuro suave */
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+      header p {
+        font-size: 1em;
+      }
+      .products {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Catalina Catarina – Detalles que Sonríen</h1>
+    <p>Combinamos cuidado, calidad y sabor en lunch boxes escolares, creando momentos de sabor y diversión que encantan a los niños.</p>
+    <a href="#productos" class="cta-button">Ver Productos</a>
+  </header>
+
+  <!-- SECCIÓN DE PRODUCTOS -->
+  <section class="products" id="productos">
+    <div class="product-card">
+      <img src="**imagenes/lunchbox1.jpg**" alt="**Lunch box colorida para niños**">
+      <h3>Lunch Box Colorida</h3>
+      <p>Divertida y práctica para llevar el almuerzo al colegio.</p>
+    </div>
+    <div class="product-card">
+      <img src="**imagenes/lunchbox2.jpg**" alt="**Lunch box con compartimentos**">
+      <h3>Lunch Box Compartimentos</h3>
+      <p>Organiza cada bocado de manera divertida y segura.</p>
+    </div>
+    <div class="product-card">
+      <img src="**imagenes/lunchbox3.jpg**" alt="**Lunch box temática para niños**">
+      <h3>Lunch Box Temática</h3>
+      <p>Diseños que encantan y hacen del almuerzo un momento especial.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2026 Catalina Catarina. Todos los derechos reservados.  
+    <br>
+    Síguenos en: 
+    <a href="**https://www.instagram.com/tuusuario**" target="_blank">Instagram</a> |
+    <a href="**https://www.facebook.com/tuusuario**" target="_blank">Facebook</a>
+  </footer>
+
+</body>
+</html>
